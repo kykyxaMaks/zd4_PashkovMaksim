@@ -1,0 +1,17 @@
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\bin\Debug\netstandard2.0\zd4_PashkovMaksim.deps.json
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\bin\Debug\netstandard2.0\zd4_PashkovMaksim.dll
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\bin\Debug\netstandard2.0\ref\zd4_PashkovMaksim.dll
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\bin\Debug\netstandard2.0\zd4_PashkovMaksim.pdb
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\zd4_PashkovMaksim.csproj.AssemblyReference.cache
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\zd4_PashkovMaksim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\CreditPage.xaml.g.cs
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\CursPage.xaml.g.cs
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\zd4_PashkovMaksim.AssemblyInfoInputs.cache
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\zd4_PashkovMaksim.AssemblyInfo.cs
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\zd4_PashkovMaksim.csproj.CoreCompileInputs.cache
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\zd4_PashkovMaksim.dll
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\refint\zd4_PashkovMaksim.dll
+C:\Pashkov\zd4_PashkovMaksim\zd4_PashkovMaksim\obj\Debug\netstandard2.0\zd4_PashkovMaksim.pdb

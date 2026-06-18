@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_PashkovMaksim.CursPage"
+             Title="Курс валюты">
+
+    <StackLayout Padding="20">
+
+        <Label
+            Text="Курсы валют"
+            FontSize="20"/>
+
+        <Label Text="USD = 80.000"/>
+
+        <Label Text="EUR = 86.000"/>
+
+        <DatePicker/>
+
+    </StackLayout>
+
+</ContentPage>

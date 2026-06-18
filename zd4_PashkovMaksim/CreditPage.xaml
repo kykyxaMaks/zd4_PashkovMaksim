@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_PashkovMaksim.CreditPage"
+             Title="Кредитный калькулятор">
+    <ScrollView>
+        <StackLayout Padding="20">
+
+            <Label Text="Сумма кредита"/>
+
+            <Entry
+                x:Name="sumEntry"
+                Keyboard="Numeric"/>
+
+            <Label Text="Срок (месяцев)"/>
+
+            <Entry
+                x:Name="monthEntry"
+                Keyboard="Numeric"/>
+
+            <Label Text="Вид платежа"/>
+
+            <Picker>
+                <Picker.Items>
+                    <x:String>Аннуитетный</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Процентная ставка"/>
+
+            <Slider
+                x:Name="rateSlider"
+                Maximum="30"
+                Minimum="1"
+                Value="5"
+                ValueChanged="rateSlider_ValueChanged"/>
+
+            <Label
+                x:Name="rateLabel"
+                Text="1 %"/>
+
+            <Button
+                Text="Рассчитать"
+                Clicked="Button_Clicked"/>
+
+            <Label
+                x:Name="monthPayLabel"/>
+
+            <Label
+                x:Name="totalLabel"/>
+
+            <Label
+                x:Name="overpayLabel"/>
+
+        </StackLayout>
+    </ScrollView>
+                
+</ContentPage>

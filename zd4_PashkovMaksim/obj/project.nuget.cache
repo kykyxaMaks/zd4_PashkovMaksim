@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "OTxE3MjrUx3Bnos2YSGQNxjR1DWuM30AUfyyVsf4fMSRngvY9W6m8tu60RxhehkZt3pu8BrKBqpyxDPNF2ul9g==",
+  "success": true,
+  "projectFilePath": "C:\\Pashkov\\zd4_PashkovMaksim\\zd4_PashkovMaksim\\zd4_PashkovMaksim.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\st310-05\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\st310-05\\.nuget\\packages\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512",
+    "C:\\Users\\st310-05\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Users\\st310-05\\.nuget\\packages\\xamarin.essentials\\1.7.0\\xamarin.essentials.1.7.0.nupkg.sha512",
+    "C:\\Users\\st310-05\\.nuget\\packages\\xamarin.forms\\5.0.0.2196\\xamarin.forms.5.0.0.2196.nupkg.sha512"
+  ],
+  "logs": []
+}
